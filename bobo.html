@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Test : Pourcentage Bobo Bruxellois</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #faf6f1;
+        color: #333;
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+        line-height: 1.6;
+    }
+    h1 {
+        text-align: center;
+        color: #e07a5f;
+    }
+    fieldset {
+        border: none;
+        margin-bottom: 25px;
+        padding: 15px 20px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    }
+    legend {
+        font-weight: bold;
+        font-size: 18px;
+        color: #3d405b;
+        margin-bottom: 10px;
+    }
+    label {
+        display: inline-block;
+        margin: 4px 8px;
+        padding: 5px 10px;
+        border-radius: 6px;
+        background: #f4f1de;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+    label:hover {
+        background: #e0ddd3;
+    }
+    input[type="radio"] {
+        margin-right: 5px;
+    }
+    button {
+        background: #81b29a;
+        color: white;
+        border: none;
+        padding: 14px 24px;
+        font-size: 17px;
+        cursor: pointer;
+        border-radius: 10px;
+        display: block;
+        margin: 25px auto;
+    }
+    button:hover {
+        background: #6a9d89;
+    }
+    .result {
+        margin-top: 25px;
+        padding: 18px;
+        background: #f4f1de;
+        border-radius: 12px;
+        font-weight: bold;
+        font-size: 18px;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<h1>🥑 Test : Quel est ton pourcentage bobo bruxellois ?</h1>
+<p style="text-align:center;">Réponds honnêtement… ou mens bien.  
+Barème : 5 = c’est ma vie | 1 = jamais (et j’assume d’être boring)</p>
+
+<form id="boboForm">
+
+<!-- Quartier & logement -->
+<fieldset>
+<legend>🏠 Quartier & logement</legend>
+<p>1. J’habite/rêve d’habiter à Ixelles, Saint-Gilles, Forest ou Marolles.</p>
+<label><input type="radio" name="q1" value="5"> 5</label>
+<label><input type="radio" name="q1" value="4"> 4</label>
+<label><input type="radio" name="q1" value="3"> 3</label>
+<label><input type="radio" name="q1" value="2"> 2</label>
+<label><input type="radio" name="q1" value="1"> 1</label>
+
+<p>2. Mon appart a parquet ancien, moulures ou mur en briques “authentiques”.</p>
+<label><input type="radio" name="q2" value="5"> 5</label>
+<label><input type="radio" name="q2" value="4"> 4</label>
+<label><input type="radio" name="q2" value="3"> 3</label>
+<label><input type="radio" name="q2" value="2"> 2</label>
+<label><input type="radio" name="q2" value="1"> 1</label>
+
+<p>3. Déménager juste pour être proche d’un marché bio ou coffee shop cute ?</p>
+<label><input type="radio" name="q3" value="5"> 5</label>
+<label><input type="radio" name="q3" value="4"> 4</label>
+<label><input type="radio" name="q3" value="3"> 3</label>
+<label><input type="radio" name="q3" value="2"> 2</label>
+<label><input type="radio" name="q3" value="1"> 1</label>
+
+<p>4. Mon balcon a plus de plantes aromatiques que de chaises.</p>
+<label><input type="radio" name="q4" value="5"> 5</label>
+<label><input type="radio" name="q4" value="4"> 4</label>
+<label><input type="radio" name="q4" value="3"> 3</label>
+<label><input type="radio" name="q4" value="2"> 2</label>
+<label><input type="radio" name="q4" value="1"> 1</label>
+</fieldset>
+
+<!-- Alimentation & boisson -->
+<fieldset>
+<legend>🥗 Alimentation & boisson</legend>
+<p>5. J’ai déjà dit “c’est pas bio ? alors non merci”.</p>
+<label><input type="radio" name="q5" value="5"> 5</label>
+<label><input type="radio" name="q5" value="4"> 4</label>
+<label><input type="radio" name="q5" value="3"> 3</label>
+<label><input type="radio" name="q5" value="2"> 2</label>
+<label><input type="radio" name="q5" value="1"> 1</label>
+
+<p>6. Mon brunch idéal coûte plus cher qu’un resto grec complet.</p>
+<label><input type="radio" name="q6" value="5"> 5</label>
+<label><input type="radio" name="q6" value="4"> 4</label>
+<label><input type="radio" name="q6" value="3"> 3</label>
+<label><input type="radio" name="q6" value="2"> 2</label>
+<label><input type="radio" name="q6" value="1"> 1</label>
+
+<p>7. Je bois du kombucha comme si c’était de l’eau.</p>
+<label><input type="radio" name="q7" value="5"> 5</label>
+<label><input type="radio" name="q7" value="4"> 4</label>
+<label><input type="radio" name="q7" value="3"> 3</label>
+<label><input type="radio" name="q7" value="2"> 2</label>
+<label><input type="radio" name="q7" value="1"> 1</label>
+
+<p>8. Je connais au moins 3 coffee shops avec des latte à la betterave.</p>
+<label><input type="radio" name="q8" value="5"> 5</label>
+<label><input type="radio" name="q8" value="4"> 4</label>
+<label><input type="radio" name="q8" value="3"> 3</label>
+<label><input type="radio" name="q8" value="2"> 2</label>
+<label><input type="radio" name="q8" value="1"> 1</label>
+</fieldset>
+
+<!-- Transport -->
+<fieldset>
+<legend>🚲 Transport</legend>
+<p>9. Mon vélo vaut plus cher que ma première voiture.</p>
+<label><input type="radio" name="q9" value="5"> 5</label>
+<label><input type="radio" name="q9" value="4"> 4</label>
+<label><input type="radio" name="q9" value="3"> 3</label>
+<label><input type="radio" name="q9" value="2"> 2</label>
+<label><input type="radio" name="q9" value="1"> 1</label>
+
+<p>10. Je possède un vélo cargo ou j’en rêve la nuit.</p>
+<label><input type="radio" name="q10" value="5"> 5</label>
+<label><input type="radio" name="q10" value="4"> 4</label>
+<label><input type="radio" name="q10" value="3"> 3</label>
+<label><input type="radio" name="q10" value="2"> 2</label>
+<label><input type="radio" name="q10" value="1"> 1</label>
+
+<p>11. Je dis “je n’ai pas de voiture” comme si c’était un diplôme.</p>
+<label><input type="radio" name="q11" value="5"> 5</label>
+<label><input type="radio" name="q11" value="4"> 4</label>
+<label><input type="radio" name="q11" value="3"> 3</label>
+<label><input type="radio" name="q11" value="2"> 2</label>
+<label><input type="radio" name="q11" value="1"> 1</label>
+</fieldset>
+
+<!-- Culture & loisirs -->
+<fieldset>
+<legend>🎨 Culture & loisirs</legend>
+<p>12. Je vais à Flagey ou Beursschouwburg plus souvent qu’au cinéma UGC.</p>
+<label><input type="radio" name="q12" value="5"> 5</label>
+<label><input type="radio" name="q12" value="4"> 4</label>
+<label><input type="radio" name="q12" value="3"> 3</label>
+<label><input type="radio" name="q12" value="2"> 2</label>
+<label><input type="radio" name="q12" value="1"> 1</label>
+
+<p>13. Je lis des fanzines imprimés sur papier recyclé.</p>
+<label><input type="radio" name="q13" value="5"> 5</label>
+<label><input type="radio" name="q13" value="4"> 4</label>
+<label><input type="radio" name="q13" value="3"> 3</label>
+<label><input type="radio" name="q13" value="2"> 2</label>
+<label><input type="radio" name="q13" value="1"> 1</label>
+
+<p>14. J’ai déjà payé pour un atelier de poterie, sérigraphie ou kombucha.</p>
+<label><input type="radio" name="q14" value="5"> 5</label>
+<label><input type="radio" name="q14" value="4"> 4</label>
+<label><input type="radio" name="q14" value="3"> 3</label>
+<label><input type="radio" name="q14" value="2"> 2</label>
+<label><input type="radio" name="q14" value="1"> 1</label>
+</fieldset>
+
+<!-- Apparence & style -->
+<fieldset>
+<legend>👗 Apparence & style</legend>
+<p>15. J’ai au moins un tote bag “spécial marché bio”.</p>
+<label><input type="radio" name="q15" value="5"> 5</label>
+<label><input type="radio" name="q15" value="4"> 4</label>
+<label><input type="radio" name="q15" value="3"> 3</label>
+<label><input type="radio" name="q15" value="2"> 2</label>
+<label><input type="radio" name="q15" value="1"> 1</label>
+
+<p>16. Je porte des lunettes rondes juste pour le style.</p>
+<label><input type="radio" name="q16" value="5"> 5</label>
+<label><input type="radio" name="q16" value="4"> 4</label>
+<label><input type="radio" name="q16" value="3"> 3</label>
+<label><input type="radio" name="q16" value="2"> 2</label>
+<label><input type="radio" name="q16" value="1"> 1</label>
+
+<p>17. Mon manteau oversized coûte plus qu’un voyage à Porto.</p>
+<label><input type="radio" name="q17" value="5"> 5</label>
+<label><input type="radio" name="q17" value="4"> 4</label>
+<label><input type="radio" name="q17" value="3"> 3</label>
+<label><input type="radio" name="q17" value="2"> 2</label>
+<label><input type="radio" name="q17" value="1"> 1</label>
+</fieldset>
+
+<!-- Engagement & valeurs -->
+<fieldset>
+<legend>🌍 Engagement & valeurs</legend>
+<p>18. J’achète tout en vrac, même le shampooing.</p>
+<label><input type="radio" name="q18" value="5"> 5</label>
+<label><input type="radio" name="q18" value="4"> 4</label>
+<label><input type="radio" name="q18" value="3"> 3</label>
+<label><input type="radio" name="q18" value="2"> 2</label>
+<label><input type="radio" name="q18" value="1"> 1</label>
+
+<p>19. J’ai déjà boycotté un resto car “pas assez local”.</p>
+<label><input type="radio" name="q19" value="5"> 5</label>
+<label><input type="radio" name="q19" value="4"> 4</label>
+<label><input type="radio" name="q19" value="3"> 3</label>
+<label><input type="radio" name="q19" value="2"> 2</label>
+<label><input type="radio" name="q19" value="1"> 1</label>
+
+<p>20. J’ai participé à une manif climatique avec mon tote bag.</p>
+<label><input type="radio" name="q20" value="5"> 5</label>
+<label><input type="radio" name="q20" value="4"> 4</label>
+<label><input type="radio" name="q20" value="3"> 3</label>
+<label><input type="radio" name="q20" value="2"> 2</label>
+<label><input type="radio" name="q20" value="1"> 1</label>
+
+<p>21. J’ai déjà expliqué à quelqu’un la différence entre “local” et “bio”.</p>
+<label><input type="radio" name="q21" value="5"> 5</label>
+<label><input type="radio" name="q21" value="4"> 4</label>
+<label><input type="radio" name="q21" value="3"> 3</label>
+<label><input type="radio" name="q21" value="2"> 2</label>
+<label><input type="radio" name="q21" value="1"> 1</label>
+</fieldset>
+
+<button type="button" onclick="calculateScore()">Voir mon résultat 🎯</button>
+</form>
+
+<div id="result" class="result" style="display:none;"></div>
+
+<script>
+function calculateScore() {
+    const form = document.getElementById('boboForm');
+    const data = new FormData(form);
+    let score = 0;
+    let totalQuestions = 21;
+    for (let value of data.values()) {
+        score += parseInt(value);
+    }
+    let percentage = Math.round((score / (totalQuestions * 5)) * 100);
+    
+    let message = "";
+    if (percentage <= 40) {
+        message = "🪩 Pas du tout bobo — Tu es immunisé contre les brunchs à 18€ et les tote bags. Respect.";
+    } else if (percentage <= 60) {
+        message = "☕ Bobo occasionnel — Tu touches à la tendance mais gardes un pied dans le monde réel.";
+    } else if (percentage <= 80) {
+        message = "🛍️ Bobo confirmé·e — Tes week-ends oscillent entre marché bio, expos photo et latte à l’avoine.";
+    } else {
+        message = "🚲 Bobo suprême — Tu as un vélo cargo prénommé ‘Maurice’ et un abonnement illimité au café de spécialité.";
+    }
+    
+    document.getElementById('result').style.display = "block";
+    document.getElementById('result').innerHTML = `🎯 Score : ${score} / ${totalQuestions*5}<br>
+    📊 Pourcentage bobo : ${percentage}%<br>
+    💬 ${message}`;
+}
+</script>
+
+</body>
+</html>
